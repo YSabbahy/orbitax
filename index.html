@@ -1,0 +1,1319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>OrbitaX</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-slate-950 font-[Inter] text-white">
+    <nav
+      class="fixed top-0 left-0 z-50 flex items-center justify-between w-full h-16 px-4 border-b shadow-lg border-white/10 bg-slate-900/70 backdrop-blur-lg lg:grid lg:grid-cols-[auto_1fr_auto]"
+    >
+      <!-- Logo Div -->
+      <div class="lg:pl-[10px]">
+        <a
+          href="#"
+          class="font-[Orbitron] text-xl bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text font-bold tracking-wider text-transparent ml-[10px]"
+        >
+          Nebula.
+        </a>
+      </div>
+
+      <input type="checkbox" id="menu-toggle-check" class="hidden peer" />
+
+      <label
+        for="menu-toggle-check"
+        class="flex items-center justify-center w-10 h-10 transition-colors cursor-pointer select-none text-slate-400 peer-checked:text-cyan-400 hover:text-white lg:hidden"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          class="w-6 h-6"
+        >
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </label>
+
+      <div
+        class="fixed top-16 left-0 z-40 hidden h-[350px] w-full flex-col gap-y-6 border-t border-white/5 bg-slate-950 px-6 py-8 peer-checked:flex lg:contents"
+      >
+        <div
+          class="flex flex-col gap-y-6 lg:flex-row lg:items-center lg:justify-self-center lg:gap-x-[100px]"
+        >
+          <ul
+            class="flex flex-col gap-y-6 lg:flex-row lg:items-center lg:justify-self-center lg:gap-x-[100px]"
+          >
+            <li class="flex lg:block">
+              <a
+                href="#"
+                class="after:content-[' '] relative inline-block cursor-pointer py-2 text-slate-400 transition-colors after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-cyan-400 after:to-blue-500 after:transition-all after:duration-500 hover:text-white hover:after:w-full"
+              >
+                Destinations
+              </a>
+            </li>
+            <li class="flex lg:block">
+              <a
+                href="#"
+                class="after:content-[' '] relative inline-block cursor-pointer py-2 text-slate-400 transition-colors after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-cyan-400 after:to-blue-500 after:transition-all after:duration-500 hover:text-white hover:after:w-full"
+              >
+                Expeditions
+              </a>
+            </li>
+            <li class="flex lg:block">
+              <a
+                href="#"
+                class="after:content-[' '] relative inline-block cursor-pointer py-2 text-slate-400 transition-colors after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-cyan-400 after:to-blue-500 after:transition-all after:duration-500 hover:text-white hover:after:w-full"
+              >
+                Our Crew
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-4 lg:pt-0 lg:mr-4 lg:justify-self-end">
+          <button
+            class="h-12 w-full lg:w-[120px] rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 border border-cyan-400/30 text-slate-950 font-bold shadow-md hover:shadow-lg hover:scale-[1.02] transition-all duration-300 active:scale-[0.98]"
+          >
+            Launch Orbit
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="relative flex flex-col items-center justify-center min-h-[calc(100vh-64px)] mt-16 overflow-hidden text-center px-4"
+    >
+      <div class="absolute inset-0 -z-10">
+        <div
+          class="absolute rounded-full top-1/4 left-1/4 size-72 bg-cyan-500/10 blur-[120px]"
+        ></div>
+        <div
+          class="absolute rounded-full bottom-1/4 right-1/4 size-72 bg-purple-600/10 blur-[120px]"
+        ></div>
+
+        <div
+          class="absolute top-[8%] left-[15%] size-[2px] bg-white rounded-full shadow-[0_0_8px_#fff]"
+        ></div>
+        <div class="absolute top-[12%] right-[25%] size-[1px] bg-white/60 rounded-full"></div>
+        <div
+          class="absolute top-[5%] right-[8%] size-[3px] bg-cyan-300 rounded-full shadow-[0_0_10px_rgba(34,211,238,0.8)]"
+        ></div>
+        <div class="absolute top-[18%] left-[40%] size-[1px] bg-white/80 rounded-full"></div>
+        <div
+          class="absolute top-[22%] right-[15%] size-[2px] bg-white rounded-full shadow-[0_0_6px_#fff]"
+        ></div>
+
+        <div
+          class="absolute top-[35%] left-[8%] size-[2px] bg-purple-300 rounded-full shadow-[0_0_8px_rgba(168,85,247,0.8)]"
+        ></div>
+        <div class="absolute top-[40%] right-[12%] size-[1px] bg-white/50 rounded-full"></div>
+        <div class="absolute top-[52%] left-[22%] size-[1px] bg-white/70 rounded-full"></div>
+        <div
+          class="absolute top-[48%] right-[35%] size-[2px] bg-cyan-400 rounded-full shadow-[0_0_6px_rgba(34,211,238,0.5)]"
+        ></div>
+        <div
+          class="absolute top-[62%] left-[15%] size-[3px] bg-white rounded-full shadow-[0_0_12px_#fff]"
+        ></div>
+        <div class="absolute top-[58%] right-[5%] size-[1px] bg-white/40 rounded-full"></div>
+
+        <div class="absolute bottom-[28%] left-[30%] size-[1px] bg-white/90 rounded-full"></div>
+        <div
+          class="absolute bottom-[32%] right-[18%] size-[2px] bg-purple-400 rounded-full shadow-[0_0_6px_rgba(168,85,247,0.6)]"
+        ></div>
+        <div
+          class="absolute bottom-[18%] left-[12%] size-[2px] bg-white rounded-full shadow-[0_0_8px_#fff]"
+        ></div>
+        <div class="absolute bottom-[10%] right-[40%] size-[1px] bg-white/70 rounded-full"></div>
+        <div
+          class="absolute bottom-[14%] right-[10%] size-[3px] bg-cyan-300 rounded-full shadow-[0_0_10px_rgba(34,211,238,0.8)]"
+        ></div>
+        <div class="absolute bottom-[5%] left-[25%] size-[1px] bg-white/40 rounded-full"></div>
+      </div>
+
+      <div class="flex flex-col items-center gap-y-5">
+        <p
+          class="px-3 py-1 text-xs font-semibold tracking-widest border rounded-full text-cyan-400 bg-cyan-500/5 border-cyan-500/20 hero-badge"
+        >
+          NEXT GENERATION SPACE TRAVEL ✦
+        </p>
+
+        <h1
+          class="font-[Orbitron] text-4xl font-extrabold tracking-wide bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent px-2 hero-title"
+        >
+          Explore The Uncharted Nebulas.
+        </h1>
+
+        <p
+          dir="rtl"
+          class="font-[Inter] text-sm text-slate-400 max-w-sm font-normal leading-relaxed px-4 hero-desc"
+        >
+          احجز مقعدك الآن في أولى الرحلات التجارية المأهولة لرصد السدم الكونية البعيدة واكتشاف أسرار
+          الفضاء السحيق بأحدث تكنولوجيا المركبات الكمية.
+        </p>
+      </div>
+
+      <div class="flex flex-col w-full max-w-sm px-4 mt-8 gap-y-4 hero-buttons">
+        <button
+          class="w-full h-12 font-bold rounded-full text-slate-950 bg-cyan-400 hover:bg-cyan-300 shadow-[0_0_25px_rgba(34,211,238,0.4)] transition-all active:scale-[0.98]"
+        >
+          Book Star-Trip
+        </button>
+
+        <button
+          class="w-full h-12 font-medium text-white transition-colors bg-transparent border rounded-full border-white/20 hover:bg-white/5 active:scale-[0.98]"
+        >
+          Watch Preview
+        </button>
+      </div>
+    </section>
+    <section
+      class="relative w-full px-6 py-20 overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 border-t border-b border-white/[0.03]"
+    >
+      <div class="flex flex-col items-center mb-16 text-center gap-y-3">
+        <p
+          class="px-2.5 py-1 text-[10px] lg:text-[13px] font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 rounded-full border border-cyan-500/20 mb-3"
+        >
+          CORE CAPABILITIES
+        </p>
+        <h2 class="font-[Orbitron] text-2xl lg:text-3xl font-extrabold text-white">
+          Our Quantum Services
+        </h2>
+        <div
+          class="h-[2px] lg:h-[3px] w-24 lg:w-28 bg-gradient-to-r from-transparent via-cyan-500 to-transparent mt-2"
+        ></div>
+      </div>
+      <div class="relative z-10 grid max-w-6xl grid-cols-1 gap-8 mx-auto md:grid-cols-3">
+        <div
+          class="relative flex flex-col items-start p-8 text-left transition-all duration-500 border bg-slate-900/40 backdrop-blur-md border-white/10 rounded-2xl hover:-translate-y-2 hover:border-cyan-500/50 hover:shadow-[0_0_30px_rgba(6,182,212,0.15)]"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="flex items-center justify-center w-12 h-12 mb-6 lucide lucide-radar rounded-xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20."
+          >
+            <path d="M19.07 4.93a10 10 0 0 0-14.14 0M16.24 7.76a6 6 0 0 0-8.49 0" />
+            <rect width="2" height="2" x="11" y="11" rx="1" />
+            <path d="M12 12L2.69 6.62" />
+          </svg>
+          <h2 class="font-[Orbitron] text-xl font-bold text-white mb-3 tracking-wide">
+            Nebula Navigation
+          </h2>
+          <p class="font-[Inter] text-sm text-slate-400 font-normal leading-relaxed">
+            Plotting safe trans-dimensional routes through wormholes and asteroid fields using
+            advanced quantum AI computers.
+          </p>
+        </div>
+
+        <div
+          class="relative flex flex-col items-start p-8 text-left transition-all duration-500 border bg-slate-900/40 backdrop-blur-md border-white/10 rounded-2xl hover:-translate-y-2 hover:border-purple-500/50 hover:shadow-[0_0_30px_rgba(168,85,247,0.15)]"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="flex items-center justify-center w-12 h-12 mb-6 text-purple-400 border lucide lucide-shield-alert rounded-xl bg-purple-500/10 border-purple-500/20"
+          >
+            <path
+              d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"
+            />
+            <path d="M12 8v4" />
+            <path d="M12 16h.01" />
+          </svg>
+          <h2 class="font-[Orbitron] text-xl font-bold text-white mb-3 tracking-wide">
+            Bio-Sphere Support
+          </h2>
+          <p class="font-[Inter] text-sm text-slate-400 font-normal leading-relaxed">
+            Complete control over artificial gravity, oxygen regeneration, and atmospheric pressure
+            for a perfect Earth-like cabin.
+          </p>
+        </div>
+
+        <div
+          class="relative flex flex-col items-start p-8 text-left transition-all duration-500 border bg-slate-900/40 backdrop-blur-md border-white/10 rounded-2xl hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)]"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="flex items-center justify-center w-12 h-12 mb-6 text-blue-400 border lucide lucide-satellite bg-blue-500/10 border-blue-500/20 rounded-xl"
+          >
+            <path d="M13 22a10 10 0 0 0 10-10" />
+            <path d="M13 18a6 6 0 0 0 6-6" />
+            <path d="M13 14a2 2 0 0 0 2-2" />
+            <path d="M8.22 8.22L2 14.44V22h7.56l6.22-6.22Z" />
+            <path d="M17 2h5v5h-5Z" />
+            <path d="M2 17h5v5H2Z" />
+            <path d="M4.5 4.5L9 9" />
+            <path d="M19.5 19.5L15 15" />
+          </svg>
+          <h2 class="font-[Orbitron] text-xl font-bold text-white mb-3 tracking-wide">
+            Tachyon Comms
+          </h2>
+          <p class="font-[Inter] text-sm text-slate-400 font-normal leading-relaxed">
+            Instantaneous intergalactic data streaming with zero latency, keeping you connected to
+            Earth from deep space.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section
+      class="relative grid w-full max-w-6xl grid-cols-2 px-6 py-8 mx-auto my-16 overflow-hidden text-center border bg-slate-900/40 backdrop-blur-md border-white/10 rounded-2xl md:grid-cols-4 gap-y-8 gap-x-4"
+    >
+      <div class="flex flex-col items-center justify-center">
+        <span
+          class="font-[Orbitron] text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-400 to-blue-500 tracking-wider drop-shadow-[0_0_15px_rgba(34,211,238,0.3)] mb-1"
+        >
+          +500
+        </span>
+
+        <p
+          class="font-[Inter] text-[10px] md:text-xs font-medium text-slate-400 uppercase tracking-widest"
+        >
+          Star-Travelers
+        </p>
+      </div>
+      <div class="flex flex-col items-center justify-center">
+        <span
+          class="font-[Orbitron] text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-400 to-blue-500 tracking-wider drop-shadow-[0_0_15px_rgba(34,211,238,0.3)] mb-1"
+        >
+          +1,000
+        </span>
+
+        <p
+          class="font-[Inter] text-[10px] md:text-xs font-medium text-slate-400 uppercase tracking-widest"
+        >
+          Light-Years Cleared
+        </p>
+      </div>
+      <div class="flex flex-col items-center justify-center">
+        <span
+          class="font-[Orbitron] text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-400 to-blue-500 tracking-wider drop-shadow-[0_0_15px_rgba(34,211,238,0.3)] mb-1"
+        >
+          +50
+        </span>
+
+        <p
+          class="font-[Inter] text-[10px] md:text-xs font-medium text-slate-400 uppercase tracking-widest"
+        >
+          Quantum Vessels
+        </p>
+      </div>
+      <div class="flex flex-col items-center justify-center">
+        <span
+          class="font-[Orbitron] text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-400 to-blue-500 tracking-wider drop-shadow-[0_0_15px_rgba(34,211,238,0.3)] mb-1"
+        >
+          +10
+        </span>
+
+        <p
+          class="font-[Inter] text-[10px] md:text-xs font-medium text-slate-400 uppercase tracking-widest"
+        >
+          Galaxies Explored
+        </p>
+      </div>
+    </section>
+    <section class="relative w-full px-4 py-32 overflow-hidden bg-slate-950">
+      <div class="absolute inset-0 z-0">
+        <div class="absolute top-[5%] left-[10%] size-[1px] bg-white/40 rounded-full"></div>
+        <div
+          class="absolute top-[8%] right-[15%] size-[2px] bg-white/60 rounded-full shadow-[0_0_6px_#fff]"
+        ></div>
+        <div class="absolute top-[12%] left-[25%] size-[1px] bg-white/80 rounded-full"></div>
+        <div
+          class="absolute top-[15%] right-[40%] size-[3px] bg-white rounded-full shadow-[0_0_10px_#fff] animate-pulse"
+        ></div>
+        <div class="absolute top-[18%] left-[45%] size-[1px] bg-white/30 rounded-full"></div>
+        <div class="absolute top-[22%] right-[8%] size-[2px] bg-white/50 rounded-full"></div>
+        <div class="absolute top-[25%] left-[18%] size-[1px] bg-white/90 rounded-full"></div>
+        <div
+          class="absolute top-[28%] right-[28%] size-[2px] bg-white/70 rounded-full shadow-[0_0_4px_#fff]"
+        ></div>
+
+        <div class="absolute top-[35%] left-[5%] size-[1px] bg-white/40 rounded-full"></div>
+        <div class="absolute top-[38%] right-[22%] size-[2px] bg-white/80 rounded-full"></div>
+        <div class="absolute top-[40%] right-[12%] size-[1px] bg-white/50 rounded-full"></div>
+        <div
+          class="absolute top-[43%] left-[32%] size-[2px] bg-white/60 rounded-full animate-pulse"
+        ></div>
+        <div class="absolute top-[46%] right-[48%] size-[1px] bg-white/70 rounded-full"></div>
+        <div
+          class="absolute top-[48%] right-[35%] size-[2px] bg-white/80 rounded-full shadow-[0_0_6px_rgba(255,255,255,0.6)]"
+        ></div>
+        <div class="absolute top-[52%] left-[22%] size-[1px] bg-white/70 rounded-full"></div>
+        <div class="absolute top-[55%] right-[17%] size-[1px] bg-white/40 rounded-full"></div>
+
+        <div
+          class="absolute top-[60%] left-[12%] size-[2px] bg-white/90 rounded-full shadow-[0_0_6px_#fff]"
+        ></div>
+        <div
+          class="absolute top-[62%] left-[15%] size-[3px] bg-white rounded-full shadow-[0_0_12px_#fff] animate-pulse"
+        ></div>
+        <div class="absolute top-[65%] right-[30%] size-[1px] bg-white/50 rounded-full"></div>
+        <div class="absolute top-[68%] left-[42%] size-[2px] bg-white/60 rounded-full"></div>
+        <div class="absolute top-[72%] right-[7%] size-[1px] bg-white/40 rounded-full"></div>
+        <div class="absolute top-[75%] left-[28%] size-[2px] bg-white/80 rounded-full"></div>
+        <div class="absolute top-[78%] right-[20%] size-[1px] bg-white/70 rounded-full"></div>
+
+        <div class="absolute bottom-[5%] left-[15%] size-[2px] bg-white/60 rounded-full"></div>
+        <div class="absolute bottom-[8%] right-[12%] size-[1px] bg-white/40 rounded-full"></div>
+        <div
+          class="absolute bottom-[12%] left-[45%] size-[2px] bg-white/80 rounded-full shadow-[0_0_5px_#fff]"
+        ></div>
+        <div class="absolute bottom-[15%] right-[35%] size-[1px] bg-white/90 rounded-full"></div>
+        <div
+          class="absolute bottom-[18%] left-[12%] size-[2px] bg-white rounded-full shadow-[0_0_8px_#fff] animate-pulse"
+        ></div>
+        <div class="absolute bottom-[22%] right-[25%] size-[1px] bg-white/30 rounded-full"></div>
+        <div class="absolute bottom-[25%] left-[38%] size-[2px] bg-white/70 rounded-full"></div>
+        <div class="absolute bottom-[28%] left-[30%] size-[1px] bg-white/90 rounded-full"></div>
+        <div
+          class="absolute bottom-[32%] right-[18%] size-[2px] bg-white/80 rounded-full shadow-[0_0_6px_rgba(255,255,255,0.6)]"
+        ></div>
+      </div>
+      <div class="relative z-10 flex flex-col items-center mb-24 text-center">
+        <span
+          class="text-[10px] font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-500/20 mb-3"
+        >
+          Live Expedition Track
+        </span>
+        <h2 class="font-[Orbitron] text-3xl font-extrabold text-white tracking-wide">
+          Mission Flight Path
+        </h2>
+        <div
+          class="h-[2px] w-24 bg-gradient-to-r from-transparent via-cyan-500 to-transparent mt-4"
+        ></div>
+      </div>
+
+      <div class="relative z-10 flex flex-col max-w-4xl mx-auto gap-y-16">
+        <div
+          class="absolute left-4 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-cyan-500 via-purple-500 to-slate-900 -translate-x-1/2 z-0"
+        ></div>
+
+        <div
+          class="relative z-10 flex flex-col items-start justify-between w-full pl-12 md:flex-row md:items-center md:pl-0"
+        >
+          <div
+            class="absolute left-4 md:left-1/2 size-4 rounded-full bg-cyan-400 -translate-x-1/2 shadow-[0_0_15px_#22d3ee] animate-pulse"
+          ></div>
+          <div
+            class="hover:-translate-y-2 w-full md:w-[45%] bg-slate-900/50 backdrop-blur-md border border-white/5 rounded-xl p-6 hover:border-cyan-500/30 transition-all duration-300"
+          >
+            <span class="font-[Orbitron] text-xs font-bold text-cyan-400 block mb-1"
+              >T-MINUS 00:00:00</span
+            >
+            <h3 class="font-[Orbitron] text-lg font-bold text-white mb-2">Atmospheric Breach</h3>
+            <span
+              class="text-[9px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 inline-block mb-3"
+            >
+              [ STAGE 01 - COMPLETED ]
+            </span>
+            <p class="font-[Inter] text-sm text-slate-400 font-normal leading-relaxed">
+              Vessel engines at 100% capacity. Leaving Earth's orbit and entering hyper-drive
+              readiness.
+            </p>
+          </div>
+          <div class="hidden md:block w-[45%]"></div>
+        </div>
+
+        <div
+          class="relative z-10 flex flex-col items-start justify-between w-full pl-12 md:flex-row md:items-center md:pl-0"
+        >
+          <div
+            class="absolute left-4 md:left-1/2 size-4 rounded-full bg-purple-400 -translate-x-1/2 shadow-[0_0_15px_#a855f7] animate-pulse"
+          ></div>
+          <div class="hidden md:block w-[45%]"></div>
+          <div
+            class="hover:-translate-y-2 w-full md:w-[45%] bg-slate-900/50 backdrop-blur-md border border-white/5 rounded-xl p-6 hover:border-purple-500/30 transition-all duration-300"
+          >
+            <span class="font-[Orbitron] text-xs font-bold text-purple-400 block mb-1"
+              >DEEP SPACE TRANSIT</span
+            >
+            <h3 class="font-[Orbitron] text-lg font-bold text-white mb-2">Wormhole Transition</h3>
+            <span
+              class="text-[9px] font-bold text-cyan-400 bg-cyan-500/10 px-2 py-0.5 rounded border border-cyan-500/20 inline-block mb-3 animate-pulse"
+            >
+              [ STAGE 02 - IN PROGRESS ]
+            </span>
+            <p class="font-[Inter] text-sm text-slate-400 font-normal leading-relaxed">
+              Navigating through the Sector-7 wormhole. Gravity stabilizers active. Structural
+              integrity nominal.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="relative z-10 flex flex-col items-start justify-between w-full pl-12 md:flex-row md:items-center md:pl-0"
+        >
+          <div
+            class="absolute -translate-x-1/2 border rounded-full left-4 md:left-1/2 size-4 bg-slate-800 border-slate-700"
+          ></div>
+          <div
+            class="hover:-translate-y-2 w-full md:w-[45%] bg-slate-900/50 backdrop-blur-md border border-white/5 rounded-xl p-6 hover:border-slate-700 transition-all duration-300"
+          >
+            <span class="font-[Orbitron] text-xs font-bold text-slate-500 block mb-1"
+              >THE DESTINATION</span
+            >
+            <h3 class="font-[Orbitron] text-lg font-bold text-white mb-2">
+              Nebula Orbital Insertion
+            </h3>
+            <span
+              class="text-[9px] font-bold text-slate-500 bg-slate-800 px-2 py-0.5 rounded inline-block mb-3"
+            >
+              [ STAGE 03 - PENDING ]
+            </span>
+            <p class="font-[Inter] text-sm text-slate-400 font-normal leading-relaxed">
+              Approaching the uncharted nebula core. Quantum sensors deployment scheduled upon
+              arrival.
+            </p>
+          </div>
+          <div class="hidden md:block w-[45%]"></div>
+        </div>
+      </div>
+    </section>
+    <section class="relative w-full px-4 py-32 overflow-hidden bg-slate-950">
+      <div class="absolute inset-0 z-0">
+        <div class="absolute top-[5%] left-[12%] size-[1px] bg-white/40 rounded-full"></div>
+        <div
+          class="absolute top-[8%] right-[18%] size-[2px] bg-white/60 rounded-full shadow-[0_0_6px_#fff]"
+        ></div>
+        <div
+          class="absolute top-[15%] right-[35%] size-[3px] bg-white rounded-full shadow-[0_0_10px_#fff] animate-pulse"
+        ></div>
+        <div class="absolute top-[25%] left-[8%] size-[1px] bg-white/90 rounded-full"></div>
+        <div class="absolute top-[42%] right-[12%] size-[1px] bg-white/50 rounded-full"></div>
+        <div
+          class="absolute top-[48%] left-[25%] size-[2px] bg-cyan-400 rounded-full shadow-[0_0_6px_rgba(34,211,238,0.5)]"
+        ></div>
+        <div
+          class="absolute top-[65%] left-[15%] size-[3px] bg-white rounded-full shadow-[0_0_12px_#fff] animate-pulse"
+        ></div>
+        <div class="absolute top-[78%] right-[22%] size-[1px] bg-white/70 rounded-full"></div>
+        <div class="absolute bottom-[8%] left-[30%] size-[1px] bg-white/90 rounded-full"></div>
+        <div
+          class="absolute bottom-[15%] right-[15%] size-[2px] bg-purple-400 rounded-full shadow-[0_0_6px_rgba(168,85,247,0.6)]"
+        ></div>
+      </div>
+      <div class="relative z-10 flex flex-col items-center mb-24 text-center">
+        <span
+          class="text-[10px] font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-500/20 mb-3"
+        >
+          EXPEDITION PASSES
+        </span>
+        <h2 class="font-[Orbitron] text-3xl font-extrabold text-white tracking-wide">
+          Select Your Orbit
+        </h2>
+        <p class="font-[Inter] text-sm text-slate-400 font-normal mt-3 max-w-sm leading-relaxed">
+          Choose the perfect vessel clearance for your interstellar journey.
+        </p>
+        <div
+          class="h-[2px] w-24 bg-gradient-to-r from-transparent via-cyan-500 to-transparent mt-5"
+        ></div>
+      </div>
+
+      <div
+        class="relative z-10 grid items-center max-w-6xl grid-cols-1 gap-8 mx-auto md:grid-cols-3"
+      >
+        <div
+          class="flex flex-col p-8 transition-all duration-300 border bg-slate-900/40 backdrop-blur-md border-white/5 rounded-2xl hover:border-white/10 hover:-translate-y-1"
+        >
+          <h3
+            class="font-[Orbitron] text-xs font-bold text-slate-400 uppercase tracking-widest mb-4"
+          >
+            ORBITAL PASS
+          </h3>
+          <div class="flex items-baseline mb-6 gap-x-1">
+            <span class="font-[Orbitron] text-4xl font-extrabold text-white">$49</span>
+            <span class="font-[Inter] text-xs text-slate-500">/ per sector</span>
+          </div>
+          <ul class="flex-1 space-y-4">
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Low-orbit Earth transit
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Standard glass capsule
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Basic life support system
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Digital mission log access
+            </li>
+          </ul>
+          <button
+            class="w-full bg-slate-800 hover:bg-slate-700 text-white font-[Orbitron] text-[11px] font-bold py-3.5 px-4 rounded-xl transition-all duration-300 text-center mt-8 tracking-wider border border-white/5"
+          >
+            LAUNCH BASIC
+          </button>
+        </div>
+
+        <div
+          class="bg-slate-900/70 backdrop-blur-md border-2 border-cyan-500/50 rounded-2xl p-8 flex flex-col relative md:scale-105 shadow-[0_0_30px_rgba(34,211,238,0.15)] transition-all duration-300 hover:shadow-[0_0_40px_rgba(34,211,238,0.25)] hover:-translate-y-1"
+        >
+          <div
+            class="absolute -top-3 left-1/2 -translate-x-1/2 bg-cyan-500 text-slate-950 font-[Orbitron] text-[9px] font-extrabold px-3 py-1 rounded-full uppercase tracking-widest shadow-[0_0_10px_#22d3ee]"
+          >
+            MOST POPULAR
+          </div>
+          <h3
+            class="font-[Orbitron] text-xs font-bold text-cyan-400 uppercase tracking-widest mb-4 mt-2"
+          >
+            NEBULA DRIVE
+          </h3>
+          <div class="flex items-baseline mb-6 gap-x-1">
+            <span class="font-[Orbitron] text-4xl font-extrabold text-white">$149</span>
+            <span class="font-[Inter] text-xs text-slate-400">/ per sector</span>
+          </div>
+          <ul class="flex-1 space-y-4">
+            <li class="font-[Inter] text-xs text-slate-200 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-cyan-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Wormhole breach clearance
+            </li>
+            <li class="font-[Inter] text-xs text-slate-200 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-cyan-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Premium Neon cockpit seating
+            </li>
+            <li class="font-[Inter] text-xs text-slate-200 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-cyan-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Hyper-drive acceleration
+            </li>
+            <li class="font-[Inter] text-xs text-slate-200 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-cyan-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Maximum shield protection
+            </li>
+            <li class="font-[Inter] text-xs text-slate-200 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-cyan-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Quantum food capsule supply
+            </li>
+          </ul>
+          <button
+            class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-[Orbitron] text-[11px] font-extrabold py-3.5 px-4 rounded-xl transition-all duration-300 text-center mt-8 tracking-wider shadow-[0_0_15px_rgba(34,211,238,0.4)]"
+          >
+            ENGAGE HYPER-DRIVE
+          </button>
+        </div>
+
+        <div
+          class="flex flex-col p-8 transition-all duration-300 border bg-slate-900/40 backdrop-blur-md border-white/5 rounded-2xl hover:border-white/10 hover:-translate-y-1"
+        >
+          <h3
+            class="font-[Orbitron] text-xs font-bold text-slate-400 uppercase tracking-widest mb-4"
+          >
+            GALACTIC COMMAND
+          </h3>
+          <div class="flex items-baseline mb-6 gap-x-1">
+            <span class="font-[Orbitron] text-4xl font-extrabold text-white">$299</span>
+            <span class="font-[Inter] text-xs text-slate-500">/ per sector</span>
+          </div>
+          <ul class="flex-1 space-y-4">
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Full galaxy exploration access
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Co-pilot deck control (1 hour)
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Autonomous piloting mode
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Deep-space quantum sensors
+            </li>
+            <li class="font-[Inter] text-xs text-slate-300 flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="mr-2 text-emerald-400 shrink-0"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Encrypted live Earth comms
+            </li>
+          </ul>
+          <button
+            class="w-full bg-slate-800 hover:bg-slate-700 text-white font-[Orbitron] text-[11px] font-bold py-3.5 px-4 rounded-xl transition-all duration-300 text-center mt-8 tracking-wider border border-white/5"
+          >
+            CLAIM COMMAND
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="relative w-full px-4 py-32 overflow-hidden bg-slate-950">
+      <div class="absolute inset-0 z-0">
+        <div class="absolute top-[10%] left-[5%] size-[1px] bg-white/40 rounded-full"></div>
+        <div
+          class="absolute top-[15%] right-[25%] size-[2px] bg-white/60 rounded-full shadow-[0_0_6px_#fff]"
+        ></div>
+        <div class="absolute top-[35%] left-[40%] size-[1px] bg-white/30 rounded-full"></div>
+        <div
+          class="absolute top-[55%] right-[8%] size-[2px] bg-purple-500/40 rounded-full shadow-[0_0_8px_rgba(168,85,247,0.5)]"
+        ></div>
+        <div class="absolute bottom-[20%] left-[18%] size-[1px] bg-white/80 rounded-full"></div>
+        <div class="absolute bottom-[10%] right-[30%] size-[2px] bg-white/50 rounded-full"></div>
+      </div>
+
+      <div class="relative z-10 flex flex-col items-center mb-24 text-center">
+        <span
+          class="text-[10px] font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-500/20 mb-3"
+        >
+          FLIGHT CREW
+        </span>
+        <h2 class="font-[Orbitron] text-3xl font-extrabold text-white tracking-wide">
+          Meet The Commanders
+        </h2>
+        <div
+          class="h-[2px] w-24 bg-gradient-to-r from-transparent via-cyan-500 to-transparent mt-5"
+        ></div>
+      </div>
+
+      <div class="relative z-10 grid max-w-5xl grid-cols-1 gap-8 mx-auto md:grid-cols-3">
+        <div
+          class="bg-slate-900/30 backdrop-blur-md border border-white/5 rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 group hover:-translate-y-2 hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(168,85,247,0.1)]"
+        >
+          <div
+            class="mb-4 overflow-hidden transition-all duration-500 border-2 rounded-full size-28 border-white/10 group-hover:border-cyan-400 group-hover:scale-105"
+          >
+            <img
+              src="photo-1534528741775-53994a69daeb.webp"
+              alt="Commander"
+              style="object-position: 50% 20%"
+              class="object-cover w-full h-full transition-all duration-500 filter grayscale group-hover:grayscale-0"
+            />
+          </div>
+          <span
+            class="text-[9px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 mb-2 tracking-widest"
+          >
+            ● LIVE_ACTIVE
+          </span>
+          <h3 class="font-[Orbitron] text-base font-bold text-white tracking-wide">
+            Capt. Sarah Vance
+          </h3>
+          <p class="font-[Inter] text-xs font-semibold text-cyan-400 mt-1 uppercase tracking-wider">
+            Vessel Commander
+          </p>
+          <p
+            class="font-[Inter] text-xs text-slate-400 font-normal leading-relaxed mt-4 max-w-[220px]"
+          >
+            Over 4,500 hours of deep space navigation and wormhole transit experience.
+          </p>
+        </div>
+
+        <div
+          class="bg-slate-900/30 backdrop-blur-md border border-white/5 rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 group hover:-translate-y-2 hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(168,85,247,0.1)]"
+        >
+          <div
+            class="mb-4 overflow-hidden transition-all duration-500 border-2 rounded-full size-28 border-white/10 group-hover:border-cyan-400 group-hover:scale-105"
+          >
+            <img
+              src="photo-1507003211169-0a1dd7228f2d.webp"
+              alt="Chief Pilot"
+              style="object-position: 50% 20%"
+              class="object-cover w-full h-full transition-all duration-500 filter grayscale group-hover:grayscale-0"
+            />
+          </div>
+          <span
+            class="text-[9px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 mb-2 tracking-widest"
+          >
+            ● LIVE_ACTIVE
+          </span>
+          <h3 class="font-[Orbitron] text-base font-bold text-white tracking-wide">
+            Marcus Thorne
+          </h3>
+          <p class="font-[Inter] text-xs font-semibold text-cyan-400 mt-1 uppercase tracking-wider">
+            Chief Flight Pilot
+          </p>
+          <p
+            class="font-[Inter] text-xs text-slate-400 font-normal leading-relaxed mt-4 max-w-[220px]"
+          >
+            Specialist in hyper-drive acceleration and manual nebula grid maneuvering.
+          </p>
+        </div>
+
+        <div
+          class="bg-slate-900/30 backdrop-blur-md border border-white/5 rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 group hover:-translate-y-2 hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(168,85,247,0.1)]"
+        >
+          <div
+            class="mb-4 overflow-hidden transition-all duration-500 border-2 rounded-full size-28 border-white/10 group-hover:border-cyan-400 group-hover:scale-105"
+          >
+            <img
+              src="photo-1500648767791-00dcc994a43e.webp"
+              alt="Quantum Engineer"
+              style="object-position: 50% 20%"
+              class="object-cover w-full h-full transition-all duration-500 filter grayscale group-hover:grayscale-0"
+            />
+          </div>
+          <span
+            class="text-[9px] font-bold text-cyan-400 bg-cyan-500/10 px-2 py-0.5 rounded border border-cyan-500/20 mb-2 tracking-widest"
+          >
+            ○ IN_TRANSIT
+          </span>
+          <h3 class="font-[Orbitron] text-base font-bold text-white tracking-wide">
+            Dr. Alex Chen
+          </h3>
+          <p class="font-[Inter] text-xs font-semibold text-cyan-400 mt-1 uppercase tracking-wider">
+            Quantum Engineer
+          </p>
+          <p
+            class="font-[Inter] text-xs text-slate-400 font-normal leading-relaxed mt-4 max-w-[220px]"
+          >
+            Mastermind behind core stability, shield optimization, and life support systems.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="relative w-full px-4 py-32 overflow-hidden bg-slate-950">
+      <div class="absolute inset-0 z-0">
+        <div class="absolute top-[5%] left-[8%] size-[1px] bg-white/40 rounded-full"></div>
+        <div
+          class="absolute top-[20%] right-[10%] size-[2px] bg-cyan-500/20 rounded-full shadow-[0_0_8px_rgba(6,182,212,0.4)]"
+        ></div>
+        <div
+          class="absolute bottom-[15%] left-[20%] size-[2px] bg-cyan-400/30 rounded-full animate-ping duration-1000"
+        ></div>
+        <div class="absolute bottom-[5%] right-[25%] size-[1px] bg-white/30 rounded-full"></div>
+      </div>
+
+      <div class="relative z-10 flex flex-col items-center mb-20 text-center">
+        <span
+          class="text-[10px] font-bold uppercase tracking-widest text-cyan-400 bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-400/20 mb-3"
+        >
+          QUANTUM FEEDBACK
+        </span>
+        <h2 class="font-[Orbitron] text-3xl font-extrabold text-white tracking-wide">
+          Voyager Comm Logs
+        </h2>
+        <div
+          class="h-[2px] w-24 bg-gradient-to-r from-transparent via-cyan-500 to-transparent mt-4"
+        ></div>
+      </div>
+
+      <div
+        class="relative z-10 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center bg-slate-900/20 backdrop-blur-xl border border-white/5 rounded-3xl p-6 md:p-10 shadow-[0_0_50px_rgba(0,0,0,0.3)]"
+      >
+        <div
+          class="md:col-span-7 bg-slate-950/60 border border-cyan-500/20 rounded-2xl p-8 relative min-h-[300px] flex flex-col justify-between shadow-[inset_0_0_30px_rgba(6,182,212,0.05)]"
+        >
+          <div class="absolute top-3 left-4 flex gap-1.5">
+            <span class="rounded-full size-2 bg-cyan-500 animate-pulse"></span>
+            <span class="rounded-full size-2 bg-slate-700"></span>
+            <span class="rounded-full size-2 bg-slate-700"></span>
+          </div>
+          <div
+            class="absolute top-3 right-4 font-[Orbitron] text-[9px] text-cyan-500/40 tracking-widest font-bold"
+          >
+            LIVE_FEED
+          </div>
+
+          <div class="relative z-10 mt-6">
+            <span class="font-[Orbitron] text-5xl text-cyan-500/10 select-none block mb-2">“</span>
+            <p
+              id="main-review-text"
+              class="font-[Inter] text-sm md:text-base text-slate-200 font-normal leading-relaxed"
+            >
+              "The wormhole breach during the Nebula Drive transit was absolutely breathtaking.
+              Complete stability throughout the entire acceleration. Worth every single cosmic
+              credit!"
+            </p>
+          </div>
+
+          <div class="flex items-center gap-4 pt-6 mt-6 border-t border-white/5">
+            <div class="size-12 rounded-full border-2 border-cyan-400 overflow-hidden p-0.5">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80"
+                alt="Active Passenger"
+                class="object-cover object-center w-full h-full rounded-full aspect-square"
+              />
+            </div>
+            <div>
+              <h4 class="font-[Orbitron] text-sm font-bold text-white tracking-wide">
+                Sarah Jenkins
+              </h4>
+              <p
+                class="font-[Inter] text-[10px] font-semibold text-cyan-400 uppercase tracking-wider mt-0.5"
+              >
+                Sector 7 Voyager
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col w-full gap-3 md:col-span-5">
+          <div class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2 px-2">
+            Select Terminal Logs:
+          </div>
+
+          <div
+            class="flex items-center gap-4 p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/30 cursor-pointer transition-all duration-300 shadow-[0_0_15px_rgba(6,182,212,0.05)]"
+          >
+            <img
+              src="photo-1494790108377-be9c29b29330.webp"
+              class="object-cover object-center border rounded-full size-10 aspect-square border-cyan-400"
+              alt="User"
+            />
+            <div class="flex-1">
+              <h4 class="font-[Orbitron] text-xs font-bold text-white">Sarah Jenkins</h4>
+              <p class="font-[Inter] text-[9px] text-cyan-400 uppercase tracking-wider mt-0.5">
+                Nebula Passenger
+              </p>
+            </div>
+            <div class="size-2 rounded-full bg-cyan-400 shadow-[0_0_6px_#06b6d4]"></div>
+          </div>
+
+          <div
+            class="flex items-center gap-4 p-4 transition-all duration-300 border cursor-pointer group rounded-xl bg-slate-900/40 border-white/5 hover:border-cyan-500/20 hover:bg-slate-900/60"
+          >
+            <img
+              src="pngtree-young-man-smiling-in-a-light-shirt-on-white-background-perfect-png-image_19456084.webp"
+              class="object-cover object-center transition-all duration-300 border border-transparent rounded-full size-10 aspect-square filter grayscale group-hover:grayscale-0 group-hover:border-cyan-500/30"
+              alt="User"
+            />
+            <div class="flex-1">
+              <h4
+                class="font-[Orbitron] text-xs font-bold text-slate-400 group-hover:text-white transition-colors"
+              >
+                Marcus Vance
+              </h4>
+              <p
+                class="font-[Inter] text-[9px] text-slate-500 group-hover:text-cyan-400 transition-colors uppercase tracking-wider mt-0.5"
+              >
+                Elite Explorer
+              </p>
+            </div>
+            <div
+              class="transition-all rounded-full size-2 bg-slate-700 group-hover:bg-cyan-500/40"
+            ></div>
+          </div>
+
+          <div
+            class="flex items-center gap-4 p-4 transition-all duration-300 border cursor-pointer group rounded-xl bg-slate-900/40 border-white/5 hover:border-cyan-500/20 hover:bg-slate-900/60"
+          >
+            <img
+              src="photo-1438761681033-6461ffad8d80.webp"
+              class="object-cover object-center transition-all duration-300 border border-transparent rounded-full size-10 aspect-square filter grayscale group-hover:grayscale-0 group-hover:border-cyan-500/30"
+              alt="User"
+            />
+            <div class="flex-1">
+              <h4
+                class="font-[Orbitron] text-xs font-bold text-slate-400 group-hover:text-white transition-colors"
+              >
+                Dr. Amara Okafor
+              </h4>
+              <p
+                class="font-[Inter] text-[9px] text-slate-500 group-hover:text-cyan-400 transition-colors uppercase tracking-wider mt-0.5"
+              >
+                Orbital Voyager
+              </p>
+            </div>
+            <div
+              class="transition-all rounded-full size-2 bg-slate-700 group-hover:bg-cyan-500/40"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer
+      class="relative w-full px-6 pt-24 pb-12 overflow-hidden border-t bg-slate-950 border-cyan-500/10"
+    >
+      <div class="absolute inset-0 z-0">
+        <div class="absolute top-[30%] left-[10%] size-[1px] bg-white/30 rounded-full"></div>
+        <div class="absolute top-[10%] right-[20%] size-[1px] bg-white/40 rounded-full"></div>
+        <div
+          class="absolute bottom-[40%] left-[50%] size-[2px] bg-cyan-500/10 rounded-full shadow-[0_0_8px_rgba(6,182,212,0.2)]"
+        ></div>
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 gap-12 pb-16 border-b md:grid-cols-12 border-white/5">
+          <div class="flex flex-col gap-4 md:col-span-4">
+            <div class="flex items-center gap-2">
+              <span
+                class="size-3 rounded-full bg-cyan-400 shadow-[0_0_10px_#06b6d4] animate-pulse"
+              ></span>
+              <h3 class="font-[Orbitron] text-lg font-black text-white tracking-widest uppercase">
+                ORBITA<span class="text-cyan-400">X</span>
+              </h3>
+            </div>
+            <p class="font-[Inter] text-xs text-slate-400 font-normal leading-relaxed max-w-xs">
+              Next-generation deep space tourism and quantum transit networks. Connecting sectors
+              since 2088.
+            </p>
+            <div class="flex items-center gap-3 mt-2">
+              <a
+                href="#"
+                class="size-8 rounded-lg bg-slate-900 border border-white/5 flex items-center justify-center text-slate-400 hover:text-cyan-400 hover:border-cyan-500/30 hover:shadow-[0_0_15px_rgba(6,182,212,0.2)] transition-all duration-300 text-xs font-[Orbitron]"
+                >TW</a
+              >
+              <a
+                href="#"
+                class="size-8 rounded-lg bg-slate-900 border border-white/5 flex items-center justify-center text-slate-400 hover:text-cyan-400 hover:border-cyan-500/30 hover:shadow-[0_0_15px_rgba(6,182,212,0.2)] transition-all duration-300 text-xs font-[Orbitron]"
+                >DS</a
+              >
+              <a
+                href="#"
+                class="size-8 rounded-lg bg-slate-900 border border-white/5 flex items-center justify-center text-slate-400 hover:text-cyan-400 hover:border-cyan-500/30 hover:shadow-[0_0_15px_rgba(6,182,212,0.2)] transition-all duration-300 text-xs font-[Orbitron]"
+                >GH</a
+              >
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4 md:col-span-2">
+            <h4 class="font-[Orbitron] text-xs font-bold text-white uppercase tracking-wider">
+              Navigation
+            </h4>
+            <ul
+              class="flex flex-col gap-2.5 font-[Inter] text-xs font-medium text-slate-400 overflow-hidden"
+            >
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Sector Home</a
+                >
+              </li>
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Flight Crew</a
+                >
+              </li>
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Warp Passes</a
+                >
+              </li>
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Comm Logs</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-4 md:col-span-2">
+            <h4 class="font-[Orbitron] text-xs font-bold text-white uppercase tracking-wider">
+              Protocols
+            </h4>
+            <ul
+              class="flex flex-col gap-2.5 font-[Inter] text-xs font-medium text-slate-400 overflow-hidden"
+            >
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Shield Support</a
+                >
+              </li>
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Transit Rules</a
+                >
+              </li>
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >Safety Core</a
+                >
+              </li>
+              <li
+                class="transition-transform duration-300 transform hover:translate-x-2"
+                style="cursor: crosshair !important"
+              >
+                <a
+                  href="#"
+                  class="block w-full hover:text-cyan-400"
+                  style="cursor: crosshair !important"
+                  >HQ Link</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-4 md:col-span-4">
+            <h4 class="font-[Orbitron] text-xs font-bold text-white uppercase tracking-wider">
+              Sub-Space Signal
+            </h4>
+            <p class="font-[Inter] text-xs text-slate-400 font-normal leading-relaxed">
+              Subscribe to receive telemetry updates and discount warp codes.
+            </p>
+            <form
+              class="flex items-center w-full p-1 mt-1 transition-all duration-300 border bg-slate-900/60 border-white/5 rounded-xl focus-within:border-cyan-500/40"
+            >
+              <input
+                type="email"
+                placeholder="Enter coordinate email..."
+                class="w-full bg-transparent font-[Inter] text-xs text-white placeholder-slate-500 px-3 py-2 outline-none"
+              />
+              <button
+                type="submit"
+                class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-[Orbitron] font-bold text-[10px] uppercase tracking-wider px-4 py-2 rounded-lg shadow-[0_0_15px_rgba(6,182,212,0.3)] transition-all duration-300"
+              >
+                Signal
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 font-[Inter] text-[10px] font-medium text-slate-500 uppercase tracking-widest"
+        >
+          <p>© 2026 ORBITAX FLIGHT SYSTEMS. ALL FIELDS SECURED.</p>
+          <div class="flex gap-6">
+            <a href="#" class="transition-colors hover:text-slate-400">Privacy Matrix</a>
+            <a href="#" class="transition-colors hover:text-slate-400">Telemetry Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

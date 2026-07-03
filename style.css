@@ -1,0 +1,49 @@
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #06b6d4, #2563eb);
+  border-radius: 10px;
+  border: 2px solid #0f172a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #22d3ee, #3b82f6);
+}
+.hero-badge,
+.hero-title,
+.hero-desc,
+.hero-buttons {
+  opacity: 0;
+  animation: cinematicFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-badge {
+  animation-delay: 0ms;
+}
+.hero-title {
+  animation-delay: 200ms;
+}
+.hero-desc {
+  animation-delay: 400ms;
+}
+.hero-buttons {
+  animation-delay: 600ms;
+}
+
+@keyframes cinematicFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
